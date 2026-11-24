@@ -1,0 +1,14 @@
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\bin\Debug\net10.0\OperatorsAndControlFlow.exe
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\bin\Debug\net10.0\OperatorsAndControlFlow.deps.json
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\bin\Debug\net10.0\OperatorsAndControlFlow.runtimeconfig.json
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\bin\Debug\net10.0\OperatorsAndControlFlow.dll
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\bin\Debug\net10.0\OperatorsAndControlFlow.pdb
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.AssemblyInfoInputs.cache
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.AssemblyInfo.cs
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.csproj.CoreCompileInputs.cache
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.dll
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\obj\Debug\net10.0\refint\OperatorsAndControlFlow.dll
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.pdb
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\obj\Debug\net10.0\OperatorsAndControlFlow.genruntimeconfig.cache
+C:\Users\NITRO V15\OneDrive\Desktop\C#\week3\Workshop\OperatorsAndControlFlow\obj\Debug\net10.0\ref\OperatorsAndControlFlow.dll
